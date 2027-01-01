@@ -1,0 +1,33 @@
+1
+00:00:00,100 --> 00:00:04,900
+I made two Korean worksheets
+and saved them as PDFs.
+
+2
+00:00:05,100 --> 00:00:09,900
+I need editable copies
+for my next lesson.
+
+3
+00:00:10,100 --> 00:00:14,900
+One click starts both conversions.
+
+4
+00:00:15,100 --> 00:00:19,900
+I now have two files in HWPX,
+a format for editing Korean documents.
+
+5
+00:00:20,100 --> 00:00:24,900
+I check the conversion notes
+for layout details to review.
+
+6
+00:00:25,100 --> 00:00:29,900
+Here is the original PDF beside the HWPX
+opened in Hancom Hangul.
+
+7
+00:00:30,100 --> 00:00:34,900
+I changed one question in a copy.
+The rest of the page stayed in place.

@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:04,900
+Staff requests often ask me
+for the same details.
+
+2
+00:00:05,100 --> 00:00:09,900
+I choose a saved template
+for professional development.
+
+3
+00:00:10,100 --> 00:00:14,900
+The template fills in the hours,
+purpose and location.
+
+4
+00:00:15,100 --> 00:00:19,900
+I check the approval route
+before preparing a draft.
+
+5
+00:00:20,100 --> 00:00:22,900
+I choose January 11 for the request.
+
+6
+00:00:23,100 --> 00:00:29,900
+Five fields fill in the simulated form.
+Nothing goes to a school system.

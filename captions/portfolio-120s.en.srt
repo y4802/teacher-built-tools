@@ -1,0 +1,116 @@
+1
+00:00:00,100 --> 00:00:03,900
+I am a high school teacher
+in South Korea.
+
+2
+00:00:04,100 --> 00:00:07,900
+I built three Windows apps
+to cut down on paperwork.
+
+3
+00:00:08,100 --> 00:00:12,900
+Grade 1, Class 1 has 12 students.
+All records are fictional.
+
+4
+00:00:13,100 --> 00:00:17,900
+One student has two entries in January.
+I want to check the first one.
+
+5
+00:00:18,100 --> 00:00:22,900
+I select the January 4 entry
+for a literature field trip.
+
+6
+00:00:23,100 --> 00:00:27,900
+The form shows the date and reason
+from that same record.
+
+7
+00:00:28,100 --> 00:00:32,900
+The monthly grid shows attendance
+by student and day.
+
+8
+00:00:33,100 --> 00:00:37,900
+I can check all eight entries
+without scrolling.
+
+9
+00:00:38,100 --> 00:00:40,900
+I prepare the January 4 entry.
+
+10
+00:00:41,100 --> 00:00:47,900
+A demo adapter fills five fields in an
+offline NEIS form and checks each value.
+
+11
+00:00:48,100 --> 00:00:52,900
+I made two Korean worksheets
+and saved them as PDFs.
+
+12
+00:00:53,100 --> 00:00:57,900
+I need editable copies
+for my next lesson.
+
+13
+00:00:58,100 --> 00:01:02,900
+One click starts both conversions.
+
+14
+00:01:03,100 --> 00:01:07,900
+I now have two files in HWPX,
+a format for editing Korean documents.
+
+15
+00:01:08,100 --> 00:01:12,900
+I check the conversion notes
+for layout details to review.
+
+16
+00:01:13,100 --> 00:01:17,900
+Here is the original PDF beside the HWPX
+opened in Hancom Hangul.
+
+17
+00:01:18,100 --> 00:01:22,900
+I changed one question in a copy.
+The rest of the page stayed in place.
+
+18
+00:01:23,100 --> 00:01:27,900
+Staff requests often ask me
+for the same details.
+
+19
+00:01:28,100 --> 00:01:32,900
+I choose a saved template
+for professional development.
+
+20
+00:01:33,100 --> 00:01:37,900
+The template fills in the hours,
+purpose and location.
+
+21
+00:01:38,100 --> 00:01:42,900
+I check the approval route
+before preparing a draft.
+
+22
+00:01:43,100 --> 00:01:45,900
+I choose January 11 for the request.
+
+23
+00:01:46,100 --> 00:01:52,900
+Five fields fill in the simulated form.
+Nothing goes to a school system.
+
+24
+00:01:53,100 --> 00:01:59,900
+I’d use Grok to test worksheets and
+turn scores into teaching materials.

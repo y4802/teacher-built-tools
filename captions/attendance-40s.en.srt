@@ -1,0 +1,38 @@
+1
+00:00:00,100 --> 00:00:04,900
+Grade 1, Class 1 has 12 students.
+All records are fictional.
+
+2
+00:00:05,100 --> 00:00:09,900
+One student has two entries in January.
+I want to check the first one.
+
+3
+00:00:10,100 --> 00:00:14,900
+I select the January 4 entry
+for a literature field trip.
+
+4
+00:00:15,100 --> 00:00:19,900
+The form shows the date and reason
+from that same record.
+
+5
+00:00:20,100 --> 00:00:24,900
+The monthly grid shows attendance
+by student and day.
+
+6
+00:00:25,100 --> 00:00:29,900
+I can check all eight entries
+without scrolling.
+
+7
+00:00:30,100 --> 00:00:32,900
+I prepare the January 4 entry.
+
+8
+00:00:33,100 --> 00:00:39,900
+A demo adapter fills five fields in an
+offline NEIS form and checks each value.
